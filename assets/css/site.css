@@ -1,0 +1,23 @@
+/* Native fragments keep the URL and keyboard focus on the same section. */
+section[tabindex="-1"]:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: -3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	html { scroll-behavior: smooth; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*, *::before, *::after {
+		animation: none !important;
+		transition: none !important;
+	}
+
+	.banner .content, .banner .image, .banner .image img,
+	.spotlight .content, .spotlight .image, .spotlight .image img,
+	.items > * > .inner {
+		opacity: 1 !important;
+		transform: none !important;
+	}
+}
