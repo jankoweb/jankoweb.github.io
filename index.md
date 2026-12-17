@@ -1,28 +1,29 @@
 ---
 layout: default
-title: Technologie, vzdělávání a práce s daty
+lang: en
+title: Technology, Education and Data Analysis
 ---
 
 <section
 	class="banner style1 orient-left content-align-left image-position-center fullscreen onload-image-fade-in onload-content-fade-right">
 <div class="content" markdown="1">
 
-<div>WORK</div>
+<div>WORK · <a href="/cs/" lang="cs" hreflang="cs">Čeština</a></div>
 
-# Technologie, vzdělávání a práce s daty
+# Technology, Education and Data Analysis
 
-Pracuji jako `pedagog` , `výzkumník` , `webdesigner` a `programátor` .
+I’m an `educator`, `researcher`, `web designer` and `programmer`.
 {:.major}
 
-Vystudoval jsem kybernetiku. Zajímají mě technická řešení, která mají praktický přínos pro lidi.
+I studied cybernetics. I’m interested in technology that makes a practical difference in people’s lives.
 
 <ul class="actions stacked">
 	<li><a href="#zamereni"
-				class="button big wide">Zaměření</a></li>
+				class="button big wide">My focus</a></li>
 	<li><a href="#smysl"
-				class="button big wide">V čem vidím smysl</a></li>
+				class="button big wide">What matters to me</a></li>
 	<li><a href="#pomoc"
-				class="button big wide">Co dělám</a></li>
+				class="button big wide">What I do</a></li>
 </ul>
 </div>
 <div class="image">
@@ -30,141 +31,141 @@ Vystudoval jsem kybernetiku. Zajímají mě technická řešení, která mají p
 </div>
 </section>
 
-<!-- Technologie -->
+<!-- Technology -->
 <section
 	class="spotlight style1 orient-right content-align-left image-position-center onscroll-image-fade-in"
 	id="zamereni" tabindex="-1">
 <div class="content" markdown="1">
 
-## Baví mě technologie
+## I love technology
 
-Zkoumám **techniku a IT** a pracuji na řešeních, která pomáhají lidem. S tvorbou webů se zabývám přes 20 let. Vystudoval jsem **kybernetiku**.
+I explore **engineering and IT** and develop solutions that help people. I’ve been building websites for over 20 years. I studied **cybernetics**.
 
-<blockquote>Technika má sloužit lidem a ne lidé technice.</blockquote>
+<blockquote>Technology should serve people, not the other way around.</blockquote>
 </div>
 <div class="image">
 	<img src="/assets/images/work-it.jpg" alt="" />
 </div>
 </section>
 
-<!-- Vzdělávání -->
+<!-- Education -->
 <section
 	class="spotlight style1 orient-left content-align-left image-position-center onscroll-image-fade-in">
 <div class="content" markdown="1">
 
-## Vidím smysl ve vzdělávání
+## Why I teach
 
-Vzdělávání a posouvání druhých kupředu je pro mě důležité. Proto působím jako **vysokoškolský pedagog**.
+Education and helping others grow matter to me. That’s why I **teach at university**.
 
-<blockquote>Student není nádoba, kterou je třeba naplnit, ale pochodeň, kterou je třeba jen zažehnout. <div style="text-align: right">Sókratés</div></blockquote>
+<blockquote>A student is not a vessel to be filled, but a torch to be lit. <div style="text-align: right">Socrates</div></blockquote>
 </div>
 <div class="image">
 	<img src="/assets/images/work-edu.jpg" alt="" />
 </div>
 </section>
 
-<!-- Týmová práce -->
+<!-- Teamwork -->
 <section
 	class="spotlight style1 orient-right content-align-left image-position-center onscroll-image-fade-in">
 <div class="content" markdown="1">
 
-## Týmová práce
+## Teamwork
 
-Dlouhodobě se zajímám o **komunikaci, time management, vyjednávání a vedení týmů**. Ve vědě podporuji **mezioborovou spolupráci**, vidím v ní velký potenciál.
+I’ve long been interested in **communication, time management, negotiation and team leadership**. I see great potential in **interdisciplinary collaboration** and encourage it in research.
 
-<blockquote>Dobře vybudovaný tým může dosáhnout takového úspěchu, o kterém jste nikdy ani nesnili. <div style="text-align: right">John C. Maxwell</div></blockquote>
+<blockquote>A well-built team can achieve more than you ever dreamed possible. <div style="text-align: right">John C. Maxwell</div></blockquote>
 </div>
 <div class="image">
 	<img src="/assets/images/work-team.jpg" alt="" />
 </div>
 </section>
 
-<!-- V čem vidím smysl -->
+<!-- What matters to me -->
 <section class="wrapper style1 align-center" id="smysl" tabindex="-1">
 <div class="inner" markdown="1">
 
-## V čem vidím smysl
+## What matters to me
 
-Na projektu, který mám dělat, mi musí záležet. Tohle jsou oblasti, do kterých se rád zapojím.
+I want to work on projects I care about. These are the areas I’m drawn to.
 
 <div class="items style1 medium onscroll-fade-in">
 	<section>
 		<span class="icon solid style2 major fa-user-friends"></span>
-		<h3>Spojování lidí</h3>
-		<p markdown="span">Propojování lidí podobného založení a mezioborová spolupráce v týmech.</p>
+		<h3>Connecting people</h3>
+		<p markdown="span">Bringing like-minded people together and helping teams work across disciplines.</p>
 	</section>
 	<section>
 		<span class="icon solid style2 major fa-desktop"></span>
-		<h3>Technika ve prospěch lidí</h3>
-		<p markdown="span">Automatizace, přenos dat, měření a řídicí systémy, umělá inteligence, Smart Cities, IoT.</p>
+		<h3>Technology that helps people</h3>
+		<p markdown="span">Automation, data transmission, measurement and control systems, artificial intelligence, smart cities and the Internet of Things.</p>
 	</section>
 	<section>
 		<span class="icon solid style2 major fa-user"></span>
-		<h3>Zaměření na člověka</h3>
-		<p markdown="span">Sledování únavy člověka, vliv vnitřního prostředí budov, ergonomie a efektivita práce.</p>
+		<h3>Human factors</h3>
+		<p markdown="span">Monitoring fatigue, studying how indoor environments affect people, and exploring ergonomics and workplace efficiency.</p>
 	</section>
 	<section>
 		<span class="icon solid style2 major fa-key"></span>
-		<h3>Společenská témata</h3>
-		<p markdown="span">Reforma školství, duševní péče, dobročinné projekty pro zlepšování společnosti.</p>
+		<h3>Social issues</h3>
+		<p markdown="span">Education reform, mental health care and charitable projects that improve people’s lives.</p>
 	</section>
 	<section>
 		<span class="icon solid style2 major fa-leaf"></span>
-		<h3>Udržitelnost</h3>
-		<p markdown="span">Dlouhodobě udržitelné projekty, zvlášť pokud do nich investuji svůj volný čas.</p>
+		<h3>Sustainability</h3>
+		<p markdown="span">Projects that can last, especially when I’m investing my free time in them.</p>
 	</section>
 </div>
 </div>
 </section>
 
-<!-- Co dělám -->
+<!-- What I do -->
 <section class="wrapper style1 align-center" id="pomoc" tabindex="-1">
 <div class="inner" markdown="1">
 
-## Co dělám
+## What I do
 
-Rád pracuji na projektech, ve kterých vidím **smysl**, někdy i **dobrovolně**. Baví mě práce se zapálenými a aktivními lidmi. Pokud na takovém projektu pracujete, mohu pomoci, **poradit nebo nasměrovat**.
+I enjoy working on projects I find **meaningful**, sometimes as a **volunteer**. I like working with people who take initiative and care about what they do. If you’re working on a project like that, I can lend a hand, **offer advice or point you in the right direction**.
 
 <div class="items style1 medium onscroll-fade-in">
 	<section>
 		<span class="icon solid style2 major fa-code"></span>
-		<h3>Tvorba webu</h3>
-		<p markdown="span">**WordPress**, Drupal, CMSimple, Blogger. Umím **PHP**, HTML, CSS, JavaScript, SQL a další.</p>
+		<h3>Web development</h3>
+		<p markdown="span">I build websites with **WordPress**, Drupal, CMSimple and Blogger. I work with **PHP**, HTML, CSS, JavaScript, SQL and more.</p>
 	</section>
 	<section>
 		<span class="icon solid style2 major fa-keyboard"></span>
-		<h3>Programování</h3>
-		<p markdown="span">**Python**, C#, Java, bash a další jazyky.</p>
+		<h3>Programming</h3>
+		<p markdown="span">**Python**, C#, Java, Bash and other languages.</p>
 	</section>
 	<section>
 		<span class="icon solid style2 major fa-chart-bar"></span>
-		<h3>Datové analýzy</h3>
-		<p markdown="span">**Grafy a analýzy dat**: MATLAB, GNUplot, Excel, OpenCalc a další.</p>
+		<h3>Data analysis</h3>
+		<p markdown="span">I use MATLAB, GNUplot, Excel, OpenCalc and other tools to **visualize and analyze data**.</p>
 	</section>
 	<section>
 		<span class="icon solid style2 major fa-info"></span>
-		<h3>Správa informací</h3>
-		<p markdown="span">Využívání informačních technologií pro **sběr a třídění dat**, budování knowledge-base.</p>
+		<h3>Information management</h3>
+		<p markdown="span">I use technology to **collect and organize data** and build knowledge bases.</p>
 	</section>
 	<section>
 		<span class="icon solid style2 major fa-pen-nib"></span>
 		<h3>Copywriting</h3>
-		<p markdown="span">**Tvorba textů**, článků a **korektury**. Mám rád češtinu, stylistiku a jsem detailista.</p>
+		<p markdown="span">I **write copy** and articles and **proofread** texts. I love the Czech language, care about style and pay close attention to detail.</p>
 	</section>
 	<section>
 		<span class="icon solid style2 major fa-hashtag"></span>
-		<h3>Sociální sítě</h3>
-		<p markdown="span">**Nastavení a správa účtů** na Facebooku, Twitteru, LinkedIn, Instagramu a YouTube.</p>
+		<h3>Social media</h3>
+		<p markdown="span">I **set up and manage accounts** on Facebook, Twitter, LinkedIn, Instagram and YouTube.</p>
 	</section>
 	<section>
 		<span class="icon solid style2 major fa-camera"></span>
-		<h3>Fotografie</h3>
-		<p markdown="span">Nejvíce **portrétní fotografie**, dále makro, příroda i dokumentační fotografie.</p>
+		<h3>Photography</h3>
+		<p markdown="span">I specialize in **portraits** and also enjoy macro, nature and documentary photography.</p>
 	</section>
 	<section>
 		<span class="icon solid style2 major fa-cog"></span>
-		<h3>Nastavení počítačů</h3>
-		<p markdown="span">Linux a Windows.</p>
+		<h3>Computer setup</h3>
+		<p markdown="span">Linux and Windows.</p>
 	</section>
 </div>
 </div>
