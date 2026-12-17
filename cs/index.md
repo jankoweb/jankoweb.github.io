@@ -8,7 +8,7 @@ title: Technologie, vzdělávání a práce s daty
 	class="banner style1 orient-left content-align-left image-position-center fullscreen onload-image-fade-in onload-content-fade-right">
 <div class="content" markdown="1">
 
-<div>WORK · <a href="/" lang="en" hreflang="en">English</a></div>
+<div>WORK</div>
 
 # Technologie, vzdělávání a práce s daty
 

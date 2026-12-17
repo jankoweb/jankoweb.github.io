@@ -19,6 +19,14 @@
 </head>
 <body class="is-preload" data-page="work">
 
+	<nav class="language-switch">
+		{% if page.lang == "cs" %}
+		<a href="/" hreflang="en">EN</a> | CS
+		{% else %}
+		EN | <a href="/cs/" hreflang="cs">CS</a>
+		{% endif %}
+	</nav>
+
 	<!-- Wrapper -->
 	<div id="wrapper" class="divided">
 
