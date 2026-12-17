@@ -10,9 +10,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="robots" content="noindex,nofollow" />
-<link rel="icon" href="data:," />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="stylesheet" href="/assets/css/main.css" />
-<link rel="stylesheet" href="/assets/css/site.css?v=2" />
+<link rel="stylesheet" href="/assets/css/site.css?v=3" />
 <noscript>
 	<link rel="stylesheet" href="/assets/css/noscript.css" />
 </noscript>
@@ -36,6 +36,29 @@
 		<footer class="wrapper style1 align-center">
 			<div class="inner">
 				<p>
+					<a href="https://github.com/jankoweb">GitHub</a> |
+					<a href="#contact">{% if page.lang == "cs" %}Kontakt{% else %}Contact{% endif %}</a>
+				</p>
+				<form id="contact" action="https://api.web3forms.com/submit" method="post" tabindex="-1">
+					<input type="hidden" name="access_key" value="359208bc-a85f-48f0-ae43-50f75406a40c" />
+					<div class="fields">
+						<div class="field half">
+							<label for="name">{% if page.lang == "cs" %}Jméno{% else %}Name{% endif %}</label>
+							<input type="text" name="name" id="name" autocomplete="name" required />
+						</div>
+						<div class="field half">
+							<label for="email">{% if page.lang == "cs" %}E-mail{% else %}Email{% endif %}</label>
+							<input type="email" name="email" id="email" autocomplete="email" required />
+						</div>
+						<div class="field">
+							<label for="message">{% if page.lang == "cs" %}Zpráva{% else %}Message{% endif %}</label>
+							<textarea name="message" id="message" rows="5" required></textarea>
+						</div>
+					</div>
+					<button type="submit">{% if page.lang == "cs" %}Odeslat{% else %}Send message{% endif %}</button>
+					<p role="status"></p>
+				</form>
+				<p>
 					Design: <a href="https://html5up.net/story" target="_blank"
 						rel="noopener noreferrer nofollow">HTML5 UP, Story</a>
 				</p>
@@ -50,6 +73,29 @@
 	<script src="/assets/js/breakpoints.min.js"></script>
 	<script src="/assets/js/util.js"></script>
 	<script src="/assets/js/main.js"></script>
-
+	<script>
+		document.getElementById('contact').addEventListener('submit', async function (event) {
+			event.preventDefault();
+			const button = this.querySelector('button');
+			const status = this.querySelector('[role="status"]');
+			const cs = document.documentElement.lang === 'cs';
+			button.disabled = true;
+			status.textContent = cs ? 'Odesílám…' : 'Sending…';
+			try {
+				const response = await fetch(this.action, {
+					method: 'POST',
+					headers: { Accept: 'application/json' },
+					body: new FormData(this)
+				});
+				if (!response.ok || !(await response.json()).success) throw new Error();
+				this.reset();
+				status.textContent = cs ? 'Zpráva byla odeslána.' : 'Message sent.';
+			} catch {
+				status.textContent = cs ? 'Odeslání se nezdařilo. Zkuste to znovu.' : 'Could not send your message. Please try again.';
+			} finally {
+				button.disabled = false;
+			}
+		});
+	</script>
 </body>
 </html>

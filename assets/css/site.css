@@ -43,3 +43,12 @@ section[tabindex="-1"]:focus-visible {
 		transform: none !important;
 	}
 }
+
+#contact:not(:target) {
+	display: none;
+}
+
+#contact {
+	max-width: 36rem;
+	margin-inline: auto;
+}
