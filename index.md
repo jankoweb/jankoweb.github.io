@@ -8,7 +8,7 @@ title: Technology, Education and Data Analysis
 	class="banner style1 orient-left content-align-left image-position-center fullscreen onload-image-fade-in onload-content-fade-right">
 <div class="content" markdown="1">
 
-<div>WORK</div>
+<div>Janko's web</div>
 
 # Technology, Education and Data Analysis
 
